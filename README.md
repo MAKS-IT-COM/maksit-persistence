@@ -1,5 +1,8 @@
 # MaksIT.Persistence
 
+[![NuGet](https://img.shields.io/nuget/v/MaksIT.Persistence)](https://www.nuget.org/packages/MaksIT.Persistence)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue)](LICENSE.md)
+
 ![Line Coverage](https://img.shields.io/badge/Line%20Coverage-38.8%25-yellow)
 ![Branch Coverage](https://img.shields.io/badge/Branch%20Coverage-41.7%25-yellowgreen)
 ![Method Coverage](https://img.shields.io/badge/Method%20Coverage-50%25-yellowgreen)
@@ -36,7 +39,7 @@ Work leases are **not** in this package: use **MaksIT.Dapr** (`RegisterWorkLease
 - **Success / failure:** check `result.IsSuccess`. Map to HTTP with `result.ToActionResult()`.
 - **Cancellation:** `Linq2DbGuard` rethrows `OperationCanceledException` (do not wrap as a failed `Result`).
 - **Unique violation (`23505`):** `Linq2DbGuard` maps to `Conflict`.
-- **Missing row:** product persist/query ports return `NotFound` — not this library.
+- **Missing row:** product persist/query ports return `NotFound` - not this library.
 
 ## Getting Started
 
