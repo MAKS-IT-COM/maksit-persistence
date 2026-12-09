@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.0.5] - 2026-12-09
+
+### Changed
+
+- Single version carrier layout; strip secondary Version stamps and keep Chart/.env placeholders.
+
+
 ## [2.0.4] - 2026-12-08
 
 ### Changed
@@ -51,6 +58,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **Schema sync:** `RegisterSchemaSync` - add-only `ALTER TABLE ... ADD COLUMN` from a product desired-schema map.
 - **Guards:** `Linq2DbGuard` maps Postgres unique violation (`23505`) to `Result.Conflict`; rethrows `OperationCanceledException`.
 - **Mapping:** `NameConverter.ToSnakeCase` and fluent `MapScalarPropertiesToSnakeCase`.
+
 
 
 
